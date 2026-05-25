@@ -1,0 +1,21 @@
+<h1 id="judul"></h1>
+<p id="isi"></p>
+
+<script>
+const berita = {
+  1: {judul:"Berita 1", isi:"Detail berita 1"},
+  2: {judul:"Berita 2", isi:"Detail berita 2"},
+  3: {judul:"Berita 3", isi:"Detail berita 3"},
+  4: {judul:"Berita 4", isi:"Detail berita 4"},
+  5: {judul:"Berita 5", isi:"Detail berita 5"},
+  6: {judul:"Berita 6", isi:"Detail berita 6"},
+  7: {judul:"Berita 7", isi:"Detail berita 7"},
+  8: {judul:"Berita 8", isi:"Detail berita 8"}
+};
+
+const url = new URLSearchParams(window.location.search);
+const id = url.get("id");
+
+document.getElementById("judul").innerText = berita[id].judul;
+document.getElementById("isi").innerText = berita[id].isi;
+</script>

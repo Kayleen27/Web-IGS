@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>IGS Redesign</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container">
+
+    <div class="logo">
+      <img src="tulisan.png" alt="">
+    </div>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <ul class="navbar-nav ms-auto">
+
+        <!-- MENU -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            Menu
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#karyawan">Karyawan</a></li>
+            <li><a class="dropdown-item" href="#staff">Staff</a></li>
+            <li><a class="dropdown-item" href="#siswa">Siswa</a></li>
+            <li><a class="dropdown-item" href="#osis">Osis</a></li>
+            <li><a class="dropdown-item" href="#alumni">Alumni</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#karier">Karier</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="https://moodle.igs.my.id" target="_blank">
+            Moodle IGS
+          </a>
+        </li>
+
+        <!-- PPDB -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+            PPDB
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#daftar">Daftar</a></li>
+            <li><a class="dropdown-item" href="#cekLulus">Cek Lulus</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Administrasi</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Profil Sekolah</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#berita">Berita Update</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= BANNER ================= -->
+<div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+  <img src="" class="d-block w-100">
+
+      <div class="carousel-caption">
+        <h1>Welcome To IGS</h1>
+        <p>Sekolah modern berkualitas internasional.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7" class="d-block w-100">
+
+      <div class="carousel-caption">
+        <h1>Prestasi Siswa</h1>
+        <p>Membangun generasi unggul.</p>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <video autoplay muted loop class="d-block w-100">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      </video>
+
+      <div class="carousel-caption">
+        <h1>Modern Learning</h1>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<!-- ================= KARYAWAN ================= -->
+<section id="karyawan">
+  <div class="container">
+
+    <h2 class="section-title">Karyawan</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/32.jpg">
+      <div class="card-body">
+        <h5>Andi Saputra</h5>
+        <p>Manager Operasional</p>
+        <p>Tahun bekerja: 2018</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/45.jpg">
+      <div class="card-body">
+        <h5>Rudi Hartono</h5>
+        <p>Supervisor</p>
+        <p>Tahun bekerja: 2019</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/50.jpg">
+      <div class="card-body">
+        <h5>Dewi Lestari</h5>
+        <p>HRD</p>
+        <p>Tahun bekerja: 2021</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/60.jpg">
+      <div class="card-body">
+        <h5>Agus Wijaya</h5>
+        <p>IT Support</p>
+        <p>Tahun bekerja: 2022</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+<!-- ================= STAFF ================= -->
+<section id="staff">
+  <div class="container">
+
+    <h2 class="section-title">Staff</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/45.jpg">
+      <div class="card-body">
+        <h5>Siti Rahma</h5>
+        <p>Administrasi</p>
+        <p>Tahun bekerja: 2020</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/22.jpg">
+      <div class="card-body">
+        <h5>Ahmad</h5>
+        <p>Keuangan</p>
+        <p>Tahun bekerja: 2019</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/33.jpg">
+      <div class="card-body">
+        <h5>Rina</h5>
+        <p>Resepsionis</p>
+        <p>Tahun bekerja: 2021</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/40.jpg">
+      <div class="card-body">
+        <h5>Doni</h5>
+        <p>Operator</p>
+        <p>Tahun bekerja: 2022</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+<!-- ================= SISWA ================= -->
+<section id="siswa">
+  <div class="container">
+
+    <h2 class="section-title">Siswa</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/51.jpg">
+      <div class="card-body">
+        <h5>Budi</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Hobi: Basket</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/20.jpg">
+      <div class="card-body">
+        <h5>Alya</h5>
+        <p>Tahun Masuk: 2022</p>
+        <p>Hobi: Musik</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/70.jpg">
+      <div class="card-body">
+        <h5>Rizky</h5>
+        <p>Tahun Masuk: 2024</p>
+        <p>Hobi: Coding</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/55.jpg">
+      <div class="card-body">
+        <h5>Nadia</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Hobi: Dance</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+<!-- ================= OSIS ================= -->
+<section id="osis">
+  <div class="container">
+
+    <h2 class="section-title">Osis</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/65.jpg">
+      <div class="card-body">
+        <h5>Cindy</h5>
+        <p>Periode: 2025-2026</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/35.jpg">
+      <div class="card-body">
+        <h5>Fajar</h5>
+        <p>Periode: 2025-2026</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/22.jpg">
+      <div class="card-body">
+        <h5>Selvi</h5>
+        <p>Periode: 2025-2026</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/41.jpg">
+      <div class="card-body">
+        <h5>Yoga</h5>
+        <p>Periode: 2025-2026</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+<!-- ================= ALUMNI ================= -->
+<section id="alumni">
+  <div class="container">
+
+    <h2 class="section-title">Alumni</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/80.jpg">
+      <div class="card-body">
+        <h5>Kevin</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Universitas: UI</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/88.jpg">
+      <div class="card-body">
+        <h5>Michelle</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Universitas: ITB</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/90.jpg">
+      <div class="card-body">
+        <h5>Adrian</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Universitas: UGM</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/70.jpg">
+      <div class="card-body">
+        <h5>Clara</h5>
+        <p>Tahun Masuk: 2023</p>
+        <p>Universitas: Binus</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+  </div>
+</section>
+
+<!-- ================= KARIER ================= -->
+<section id="karier">
+  <div class="container">
+
+    <h2 class="section-title">Karier</h2>
+
+    <div class="alert alert-primary text-center">
+      Informasi lowongan pekerjaan IGS
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= BAHASA ASING ================= -->
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Bahasa Asing</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/10.jpg">
+      <div class="card-body text-center">
+        <h5>English</h5>
+        <p>Mrs. Anna</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/20.jpg">
+      <div class="card-body text-center">
+        <h5>Mandarin</h5>
+        <p>Mr. Lee</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/21.jpg">
+      <div class="card-body text-center">
+        <h5>Jepang</h5>
+        <p>Mrs. Yuki</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/31.jpg">
+      <div class="card-body text-center">
+        <h5>Korea</h5>
+        <p>Mr. Kim</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/44.jpg">
+      <div class="card-body text-center">
+        <h5>Arab</h5>
+        <p>Mr. Ali</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/41.jpg">
+      <div class="card-body text-center">
+        <h5>Jerman</h5>
+        <p>Mrs. Sofia</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/women/61.jpg">
+      <div class="card-body text-center">
+        <h5>Perancis</h5>
+        <p>Mrs. Claire</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://randomuser.me/api/portraits/men/66.jpg">
+      <div class="card-body text-center">
+        <h5>Spanyol</h5>
+        <p>Mr. Carlos</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+<!-- ================= KETUA YAYASAN ================= -->
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Ketua Yayasan</h2>
+
+    <div class="row align-items-center">
+
+      <div class="col-md-5">
+        <img src="foto.png" class="img-fluid rounded-4">
+      </div>
+
+      <div class="col-md-7">
+        <h3>Ko Djony</h3>
+
+        <p>
+          Ketua yayasan IGS yang berkomitmen membangun pendidikan modern.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PRESTASI ================= -->
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Prestasi IGS</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-4">
+    <div class="card custom-card">
+
+      <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846">
+
+      <div class="card-body">
+        <h5>Juara Olimpiade</h5>
+
+        <p>Siswa IGS memenangkan olimpiade nasional.</p>
+
+        <a href="prestasi.html?id=1">Selengkapnya</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card custom-card">
+
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+
+      <div class="card-body">
+        <h5>Juara Basket</h5>
+
+        <p>Tim basket IGS meraih juara tingkat provinsi.</p>
+
+        <a href="prestasi.html?id=2">Selengkapnya</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="col-md-4">
+    <div class="card custom-card">
+
+      <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846">
+
+      <div class="card-body">
+        <h5>Kompetisi Teknologi</h5>
+
+        <p>Siswa IGS memenangkan lomba inovasi digital.</p>
+
+        <a href="prestasi.html?id=3">Selengkapnya</a>
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+<!-- ================= BERITA ================= -->
+<section id="berita">
+  <div class="container">
+
+    <h2 class="section-title">Berita Update</h2>
+
+    <div class="row g-4">
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6">
+      <div class="card-body">
+        <h5>Berita 1</h5>
+        <p>Kegiatan terbaru siswa.</p>
+        <a href="berita.html?id=1">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+      <div class="card-body">
+        <h5>Berita 2</h5>
+        <p>Seminar pendidikan.</p>
+        <a href="berita.html?id=2">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7">
+      <div class="card-body">
+        <h5>Berita 3</h5>
+        <p>Prestasi akademik siswa IGS.</p>
+        <a href="berita.html?id=3">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846">
+      <div class="card-body">
+        <h5>Berita 4</h5>
+        <p>Kegiatan lomba nasional.</p>
+        <a href="berita.html?id=4">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846">
+      <div class="card-body">
+        <h5>Berita 5</h5>
+        <p>Workshop teknologi modern.</p>
+        <a href="berita.html?id=5">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6">
+      <div class="card-body">
+        <h5>Berita 6</h5>
+        <p>Kunjungan edukasi siswa.</p>
+        <a href="berita.html?id=6">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1513258496099-48168024aec0">
+      <div class="card-body">
+        <h5>Berita 7</h5>
+        <p>Program beasiswa terbaru.</p>
+        <a href="berita.html?id=7">Detail</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="card custom-card">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b">
+      <div class="card-body">
+        <h5>Berita 8</h5>
+        <p>Festival seni dan budaya.</p>
+        <a href="berita.html?id=8">Detail</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+<!-- ================= PPDB DAFTAR ================= -->
+<section id="daftar">
+  <div class="container">
+
+    <h2 class="section-title">PPDB - Daftar</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <form id="formDaftar" onsubmit="return false;">
+          <div class="mb-3">
+            <label>Nama Lengkap</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label>Email</label>
+            <input type="email" class="form-control" required>
+          </div>
+
+          <div class="mb-3">
+            <label>No HP</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <button class="btn btn-primary w-100">
+            Daftar
+          </button>
+        </form>
+
+          
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= PPDB CEK LULUS ================= -->
+<section id="cekLulus">
+  <div class="container">
+
+    <h2 class="section-title">PPDB - Cek Lulus</h2>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+
+        <form id="formCek" onsubmit="return false;">
+          <div class="mb-3">
+            <label>Nomor Pendaftaran</label>
+            <input type="text" class="form-control" required>
+          </div>
+
+          <button class="btn btn-success w-100">
+            Cek Kelulusan
+          </button>
+
+          <div id="hasilCek" class="mt-3 text-center fw-bold"></div>
+        </form>
+
+
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= KRITIK SARAN ================= -->
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Kritik dan Saran</h2>
+
+    <div class="row justify-content-center">
+
+      <div class="col-md-8">
+
+        <form>
+
+          <div class="mb-3">
+            <label>Nama</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label>Email</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <div class="mb-3">
+            <label>Pesan</label>
+            <textarea class="form-control" rows="5"></textarea>
+          </div>
+
+          <button class="btn btn-primary">
+            Kirim
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= GALERI ================= -->
+<section>
+  <div class="container">
+
+    <h2 class="section-title">Informasi IGS</h2>
+
+    <div class="row g-4 gallery">
+
+  <div class="col-md-3">
+    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6"
+    data-bs-toggle="modal"
+    data-bs-target="#imageModal"
+    onclick="showImage(this.src)">
+  </div>
+
+  <div class="col-md-3">
+    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f"
+    data-bs-toggle="modal"
+    data-bs-target="#imageModal"
+    onclick="showImage(this.src)">
+  </div>
+
+  <div class="col-md-3">
+    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7"
+    data-bs-toggle="modal"
+    data-bs-target="#imageModal"
+    onclick="showImage(this.src)">
+  </div>
+
+  <div class="col-md-3">
+    <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6"
+    data-bs-toggle="modal"
+    data-bs-target="#imageModal"
+    onclick="showImage(this.src)">
+  </div>
+
+</div>
+
+  </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="imageModal">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+
+    <div class="modal-content">
+      <div class="modal-body">
+
+        <img id="modalImage" class="modal-img">
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+  <div class="container">
+
+    <div class="row">
+
+      <div class="col-md-4">
+        <img src="tulisan.png" alt="">
+        <p>Ignatius Global School</p>
+      </div>
+
+      <div class="col-md-4">
+        <h4 style="margin-left: 10px;">Media Sosial</h4>
+
+        <div class="social-icons">
+
+          <a href="https://instagram.com" target="_blank">
+            <i class="fab fa-instagram"></i>
+          </a>
+
+          <a href="https://youtube.com" target="_blank">
+            <i class="fab fa-youtube"></i>
+          </a>
+
+          <a href="https://facebook.com" target="_blank">
+            <i class="fab fa-facebook"></i>
+          </a>
+
+          <a href="https://tiktok.com" target="_blank">
+            <i class="fab fa-tiktok"></i>
+          </a>
+
+        </div>
+      </div>
+
+      <div class="col-md-4">
+
+        <h4>Kontak</h4>
+
+        <p>Email: info@igs.sch.id</p>
+        <p>Alamat: Palembang</p>
+        <p>No HP: 08123456789</p>
+        <p>Jam Operasional: 07.00 - 16.00</p>
+
+      </div>
+
+    </div>
+
+    <hr>
+
+    <div class="text-center">
+      Kayleen + AI
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  function showImage(src){
+    document.getElementById("modalImage").src = src;
+  }
+
+  function showImage(src){
+    document.getElementById("modalImage").src = src;
+  }
+
+  // ================= PPDB DAFTAR =================
+  const formDaftar = document.getElementById("formDaftar");
+
+  formDaftar.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    alert("Pendaftaran berhasil dikirim!");
+
+    formDaftar.reset();
+  });
+
+  // ================= PPDB CEK LULUS =================
+  const formCek = document.getElementById("formCek");
+
+  formCek.addEventListener("submit", function(e){
+    e.preventDefault();
+
+    const hasil = document.getElementById("hasilCek");
+
+    const lulus = Math.random() > 0.5;
+
+    if(lulus){
+      hasil.innerHTML = "🎉 SELAMAT! Anda LULUS";
+      hasil.style.color = "green";
+    } else {
+      hasil.innerHTML = "❌ Maaf, belum lulus";
+      hasil.style.color = "red";
+    }
+  });
+</script>
+
+</body>
+</html>
